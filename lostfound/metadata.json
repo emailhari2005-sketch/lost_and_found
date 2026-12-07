@@ -1,0 +1,6 @@
+{
+  "name": "Sathyabama CampusRecover",
+  "description": "Centralized Lost & Found platform for Sathyabama Institute of Science and Technology, Chennai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

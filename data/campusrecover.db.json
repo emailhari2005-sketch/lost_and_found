@@ -1,0 +1,158 @@
+{
+  "users": [
+    {
+      "id": "69f2f795-6d32-4c12-8d9d-97b3b9c3974f",
+      "name": "hari",
+      "regNumber": "44612016",
+      "email": "emailhari2005@gmail.com",
+      "department": "School of Computing",
+      "academicYear": "3rd Year",
+      "passwordHash": "0406bbd4c932877c2905a351068657c7:5907ea04bcc7a9588d75ff1aa31df5a95ee83de3f1a70ecc53544a761f0fdda16dd024f9260b341df3992a0a612f8cb3245e3a12d0775d046d3b8616e15b6e56",
+      "role": "student",
+      "createdAt": "2026-12-01T06:59:50.751Z"
+    },
+    {
+      "id": "26cdfd92-fbcd-4113-812f-44d2e5dc0f23",
+      "name": "joenithin",
+      "regNumber": "44612019",
+      "email": "joenithin007@hmail.com",
+      "department": "School of Computing",
+      "academicYear": "3rd Year",
+      "passwordHash": "086bbefb176c8a472e52a0aa57782cc6:b8a3d39998fac46951881801adaa915334ac20dd5a0cba109cb179f4e02957906fabd0797f0cbf2a908573bb837430f9233c487e27748eda040399e03ffeb3ec",
+      "role": "student",
+      "createdAt": "2026-12-01T07:03:45.132Z"
+    }
+  ],
+  "items": [
+    {
+      "id": "6838398c-30b3-4c5f-ad77-6e337214ff0c",
+      "reportId": "SCR-F-DB40CC",
+      "type": "found",
+      "title": "watch",
+      "category": "Electronics",
+      "description": "i found the watch",
+      "color": "silver",
+      "brand": "fastrack",
+      "dateOccurred": "2026-12-01",
+      "locationName": "appamess",
+      "zoneId": "zone-north",
+      "lat": 12.8742,
+      "lng": 80.2216,
+      "imageUrl": "/uploads/9602da40-debf-4c0b-82ee-2e6d0aad9b4d.jpg",
+      "status": "Approved",
+      "ownerId": "69f2f795-6d32-4c12-8d9d-97b3b9c3974f",
+      "createdAt": "2026-12-01T07:07:23.627Z",
+      "updatedAt": "2026-12-01T07:07:23.627Z"
+    },
+    {
+      "id": "dcb2c917-dcc1-4455-9d14-da67c8376b79",
+      "reportId": "SCR-L-D36495",
+      "type": "lost",
+      "title": "mouse",
+      "category": "Electronics",
+      "description": "found near appamess",
+      "color": "black",
+      "brand": "hp",
+      "dateOccurred": "2026-12-01",
+      "locationName": "nexus hub 2",
+      "zoneId": "zone-south",
+      "lat": 12.8718,
+      "lng": 80.2221,
+      "imageUrl": "/uploads/80bf32a3-7a88-4430-ba08-c2df31906674.jpg",
+      "status": "Approved",
+      "ownerId": "69f2f795-6d32-4c12-8d9d-97b3b9c3974f",
+      "createdAt": "2026-12-01T07:02:52.281Z",
+      "updatedAt": "2026-12-01T07:02:52.281Z"
+    }
+  ],
+  "claims": [],
+  "conversations": [],
+  "messages": [],
+  "conversationReports": [],
+  "notifications": [],
+  "zones": [
+    {
+      "id": "zone-central",
+      "name": "Central Campus Zone",
+      "description": "Configurable central campus area around main quadrangle (editable by Admin)",
+      "lat": 12.873,
+      "lng": 80.2219,
+      "isDefault": true
+    },
+    {
+      "id": "zone-north",
+      "name": "North Campus Zone",
+      "description": "Configurable northern academic wing area (editable by Admin)",
+      "lat": 12.8742,
+      "lng": 80.2216
+    },
+    {
+      "id": "zone-south",
+      "name": "South Campus Zone",
+      "description": "Configurable southern campus & transit area (editable by Admin)",
+      "lat": 12.8718,
+      "lng": 80.2221
+    },
+    {
+      "id": "zone-east",
+      "name": "East Campus Zone",
+      "description": "Configurable eastern block & OMR frontage area (editable by Admin)",
+      "lat": 12.8731,
+      "lng": 80.2234
+    },
+    {
+      "id": "zone-west",
+      "name": "West Campus Zone",
+      "description": "Configurable western residential & grounds area (editable by Admin)",
+      "lat": 12.8729,
+      "lng": 80.2202
+    }
+  ],
+  "departments": [
+    {
+      "id": "dept-computing",
+      "name": "School of Computing",
+      "code": "COMP"
+    },
+    {
+      "id": "dept-eee",
+      "name": "School of Electrical & Electronics",
+      "code": "EEE"
+    },
+    {
+      "id": "dept-mech",
+      "name": "School of Mechanical Engineering",
+      "code": "MECH"
+    },
+    {
+      "id": "dept-civil",
+      "name": "School of Building & Environment",
+      "code": "CIVIL"
+    },
+    {
+      "id": "dept-bio",
+      "name": "School of Bio & Chemical Engineering",
+      "code": "BIO"
+    },
+    {
+      "id": "dept-sci",
+      "name": "School of Science & Humanities",
+      "code": "SCI"
+    },
+    {
+      "id": "dept-mgmt",
+      "name": "School of Management Studies",
+      "code": "MGMT"
+    },
+    {
+      "id": "dept-law",
+      "name": "School of Law",
+      "code": "LAW"
+    }
+  ],
+  "settings": {
+    "id": "campus_settings",
+    "allowedEmailDomains": [],
+    "requireAdminApprovalForPosts": false
+  }
+}
